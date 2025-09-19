@@ -85,7 +85,7 @@ Watch the 5-minute demo showcasing ingestion, retrieval, and Q&A:
 https://drive.google.com/file/d/1pEHqRpn0zz2wpuGn579QTAwSlBh_4ms6/view?usp=drive_link
 
 ## PPTX
-https://docs.google.com/presentation/d/1MhTjOSUT6n0bwqvsGM76QtbImUEue0Jx/edit?usp=sharing&ouid=105552650117553750561&rtpof=true&sd=true
+https://docs.google.com/presentation/d/1MhTjOSUT6n0bwqvsGM76QtbImUEue0Jx/edit?usp=sharing&ouid=106776742688812319898&rtpof=true&sd=true
 
 ## Challenges Faced
 - Optimizing inference speed on CPU-only systems (Intel Iris GPU, no NVIDIA CUDA support).
